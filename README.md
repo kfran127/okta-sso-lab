@@ -30,8 +30,14 @@ Before Okta can enforce SSO, MFA, or any access policy, it needs a clean directo
 5. Kept all users in staged status instead of activating them, since the trial tenant has a 10 active user limit and staged users do not count against it
 
 Screenshot: [Okta Directory showing all 5 department groups]
+<img width="1232" height="589" alt="Screenshot 2026-06-28 at 11 39 44 AM" src="https://github.com/user-attachments/assets/5febb79f-a8ad-4182-b32e-e773496568e3" />
+
+
+
 
 Screenshot: [User list showing all 15 imported users in staged status]
+<img width="530" height="714" alt="Screenshot 2026-06-28 at 11 48 32 AM" src="https://github.com/user-attachments/assets/61ff8a3c-2416-4ea5-af8e-67cc894d663d" />
+
 
 ---
 
@@ -54,10 +60,20 @@ A bank typically runs more than one application that holds sensitive data, and e
 9. Assigned the SecureBank-LoanSystem app to the SB-LoanOfficers group only
 
 Screenshot: [SecureBank-CoreBanking SAML configuration showing SSO URL and Audience URI]
+<img width="803" height="605" alt="Screenshot 2026-06-28 at 1 42 03 PM" src="https://github.com/user-attachments/assets/96d01d1e-133a-43d7-b4b8-ad90a3a98708" />
+<img width="722" height="404" alt="Screenshot 2026-07-02 at 1 58 22 AM" src="https://github.com/user-attachments/assets/ee26e4b0-b52a-4971-b1b4-2b65a4da99a3" />
+
 
 Screenshot: [SecureBank-LoanSystem OIDC configuration showing redirect URIs]
+<img width="2052" height="996" alt="image" src="https://github.com/user-attachments/assets/c6ac09fc-d1ec-4cb9-9cb3-9ac090c60bb2" />
+
+
 
 Screenshot: [App assignments confirming each app is scoped to its department group]
+<img width="771" height="516" alt="Screenshot 2026-06-28 at 1 43 40 PM" src="https://github.com/user-attachments/assets/05647242-5b84-43c5-9a3c-1c1c2eda6fbd" />
+
+<img width="777" height="518" alt="Screenshot 2026-06-28 at 1 51 45 PM" src="https://github.com/user-attachments/assets/12534c7e-292c-4dde-bfbe-ec5bfb337947" />
+
 
 ---
 
@@ -76,8 +92,11 @@ A password alone is not enough to protect access to banking applications. If a p
 5. Assigned the SecureBank-MFA-Policy to both SecureBank-CoreBanking and SecureBank-LoanSystem
 
 Screenshot: [SecureBank-MFA-Policy catch-all rule configuration]
+<img width="993" height="652" alt="Screenshot 2026-06-26 at 10 11 48 PM" src="https://github.com/user-attachments/assets/4a0d0aa6-30cc-4f28-8b58-899db42568c6" />
+
 
 Screenshot: [Policy assignment showing both apps covered by the MFA policy]
+<img width="1183" height="398" alt="Screenshot 2026-06-28 at 2 00 49 PM" src="https://github.com/user-attachments/assets/1f789831-504d-4816-b5e4-f1246de8419b" />
 
 ---
 
@@ -101,10 +120,18 @@ Most banks already run Microsoft 365 and manage their employee accounts in Micro
 10. Ran an end-to-end test confirming the Microsoft login redirect worked and a JIT user was created automatically in Okta
 
 Screenshot: [Entra ID app registration overview showing client ID and multi-tenant setting]
+<img width="2012" height="832" alt="image" src="https://github.com/user-attachments/assets/3f9f0209-7eac-431d-815a-df0b1430695b" />
+<img width="853" height="458" alt="Screenshot 2026-07-02 at 1 44 26 AM" src="https://github.com/user-attachments/assets/4cbe949d-4d84-4b1a-8dca-0d7093b74082" />
+
 
 Screenshot: [Okta Identity Provider configuration showing the Microsoft IdP]
+<img width="2034" height="592" alt="image" src="https://github.com/user-attachments/assets/51a02907-009b-4571-9fb5-5ac2c16bed55" />
+
 
 Screenshot: [Routing rule restricting federation to the slatterals.onmicrosoft.com domain]
+
+<img width="775" height="622" alt="Screenshot 2026-06-28 at 3 17 36 PM" src="https://github.com/user-attachments/assets/b8025077-5f9d-4ee2-b114-fd3a383fc1a9" />
+
 
 Screenshot: [JIT-provisioned user created in Okta after first Microsoft login]
 
